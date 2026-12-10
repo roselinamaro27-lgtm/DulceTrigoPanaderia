@@ -1,1 +1,1 @@
-Implementación de la arquitectura Service Layer en el Sistema de Gestión de Órdenes para Panadería. El objetivo es separar la lógica de negocio de los controladores, utilizando servicios, interfaces, DTOs y validaciones para mejorar la organización, el mantenimiento y la reutilización del código.
+
